@@ -1,0 +1,4 @@
+pyserial>=3.5
+# Optional (only needed for --plot and PostScript-to-PNG screen cropping):
+# matplotlib>=3.8
+# Pillow>=10.0

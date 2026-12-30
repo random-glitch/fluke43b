@@ -1,0 +1,8 @@
+captures/
+docs/*.pdf
+docs/*.txt
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm

@@ -1,0 +1,10 @@
+# Fluke 43B optical link: generic FTDI FT232R USB-to-serial adapter.
+#
+# Replace <YOUR_FTDI_SERIAL> with the value from:
+#   udevadm info -a -n /dev/ttyUSB0 | grep -m1 'ATTRS{serial}'
+#
+# Install:
+#   sudo cp udev/99-fluke43b.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload-rules && sudo udevadm trigger --subsystem-match=tty
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", \
+  ATTRS{serial}=="<YOUR_FTDI_SERIAL>", SYMLINK+="fluke43b", MODE="0660", GROUP="dialout"
